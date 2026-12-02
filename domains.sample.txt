@@ -1,0 +1,4 @@
+# One domain per line. Lines starting with # are ignored.
+# Copy this file, name the copy domains.txt (or domains-remove.txt), and put your own domains in it.
+example.com
+example.org
