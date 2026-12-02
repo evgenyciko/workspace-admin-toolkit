@@ -21,6 +21,11 @@
   ],
   "author": "Dion Koten",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evgenyciko/workspace-admin-toolkit.git"
+  },
+  "homepage": "https://github.com/evgenyciko/workspace-admin-toolkit#readme",
   "engines": {
     "node": ">=18"
   },
