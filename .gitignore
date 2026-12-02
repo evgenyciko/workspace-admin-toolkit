@@ -1,0 +1,8 @@
+node_modules/
+.env
+service-account*.json
+*-key.json
+reports/
+domains.txt
+domains-remove.txt
+users.txt

@@ -1,0 +1,30 @@
+{
+  "name": "workspace-admin-toolkit",
+  "version": "1.0.0",
+  "description": "Easy menu to add and verify Google Workspace domains with Cloudflare DNS, check email DNS (SPF, DKIM, DMARC), and clean up domains and aliases.",
+  "main": "src/cli.js",
+  "bin": {
+    "workspace-admin": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "doctor": "node src/cli.js doctor"
+  },
+  "keywords": [
+    "google-workspace",
+    "admin-sdk",
+    "cloudflare",
+    "dns",
+    "spf",
+    "dkim",
+    "dmarc"
+  ],
+  "author": "Dion Koten",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "googleapis": "^173.0.0"
+  }
+}
